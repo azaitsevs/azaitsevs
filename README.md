@@ -32,11 +32,12 @@ Areas I focus on:
 
 <!-- Replace placeholder badges with the technologies you use -->
 <p align="left">
-  <img src="https://img.shields.io/badge/Android-db2777?style=for-the-badge&labelColor=2b1f4f&logo=android&logoColor=ffffff" alt="Android" />
-  <img src="https://img.shields.io/badge/Languages-TBD-5a457c?style=for-the-badge&labelColor=2b1f4f" alt="Languages" />
-  <img src="https://img.shields.io/badge/Engines%20%2F%20Frameworks-TBD-5a457c?style=for-the-badge&labelColor=2b1f4f" alt="Engines / Frameworks" />
-  <img src="https://img.shields.io/badge/Local%20AI-TBD-5a457c?style=for-the-badge&labelColor=2b1f4f" alt="Local AI" />
-  <img src="https://img.shields.io/badge/Tools-TBD-5a457c?style=for-the-badge&labelColor=2b1f4f" alt="Tools" />
+  <img src="https://img.shields.io/badge/Android-db2777?style=for-the-badge&labelColor=281748&logo=android&logoColor=ffffff" alt="Android" />
+  <img src="https://img.shields.io/badge/Python-0284c7?style=for-the-badge&labelColor=281748&logo=python&logoColor=ffffff" alt="Python" />
+  <img src="https://img.shields.io/badge/Godot-0284c7?style=for-the-badge&labelColor=281748&logo=godotengine&logoColor=ffffff" alt="Godot" />
+  <img src="https://img.shields.io/badge/Ollama-db2777?style=for-the-badge&labelColor=281748&logo=ollama&logoColor=ffffff" alt="Ollama" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-d97706?style=for-the-badge&labelColor=281748&logo=huggingface&logoColor=ffffff" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/Android%20Studio-0284c7?style=for-the-badge&labelColor=281748&logo=androidstudio&logoColor=ffffff" alt="Android Studio" />
 </p>
 
 <p align="center">
@@ -96,11 +97,10 @@ Areas I focus on:
   <img src="./assets/section-contacts.svg" alt="Contacts" width="100%" />
 </p>
 
-<!-- Replace placeholder links with your real handles or remove unused ones -->
 <p align="center">
-  <a href="https://github.com/azaitsevs"><img src="https://img.shields.io/badge/GitHub-%40azaitsevs-db2777?style=for-the-badge&labelColor=2b1f4f&logo=github&logoColor=ffffff" alt="GitHub" /></a>
-  <a href="https://github.com/azaitsevs"><img src="https://img.shields.io/badge/Telegram-coming%20soon-5a457c?style=for-the-badge&labelColor=2b1f4f&logo=telegram&logoColor=ffffff" alt="Telegram" /></a>
-  <a href="https://github.com/azaitsevs"><img src="https://img.shields.io/badge/Email-coming%20soon-5a457c?style=for-the-badge&labelColor=2b1f4f&logo=maildotru&logoColor=ffffff" alt="Email" /></a>
+  <a href="https://github.com/azaitsevs"><img src="https://img.shields.io/badge/GitHub-%40azaitsevs-db2777?style=for-the-badge&labelColor=281748&logo=github&logoColor=ffffff" alt="GitHub" /></a>
+  <a href="mailto:azaitsev_sk@proton.me"><img src="https://img.shields.io/badge/Email-azaitsev__sk%40proton.me-0284c7?style=for-the-badge&labelColor=281748&logo=gmail&logoColor=ffffff" alt="Email" /></a>
+  <a href="https://t.me/COMING%20SOON"><img src="https://img.shields.io/badge/Telegram-%40COMING%20SOON-0ea5e9?style=for-the-badge&labelColor=281748&logo=telegram&logoColor=ffffff" alt="Telegram" /></a>
 </p>
 
 <p align="center">

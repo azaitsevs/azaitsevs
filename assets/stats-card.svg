@@ -17,16 +17,16 @@
   <text x="416" y="30" text-anchor="end" dominant-baseline="central" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" fill="#d8ccf2" fill-opacity="0.75">LIVE</text>
   <circle cx="28" cy="74" r="4" fill="#ffe37d" />
   <text x="42" y="74" dominant-baseline="central" font-family="Manrope, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" fill="#f3ecff" fill-opacity="0.90">Public Repositories</text>
-  <text x="412" y="74" text-anchor="end" dominant-baseline="central" font-family="JetBrains Mono, ui-monospace, monospace" font-size="14" font-weight="700" fill="#ffffff">2</text>
+  <text x="412" y="74" text-anchor="end" dominant-baseline="central" font-family="JetBrains Mono, ui-monospace, monospace" font-size="14" font-weight="700" fill="#ffffff">3</text>
   <circle cx="28" cy="99" r="4" fill="#ff7aa2" />
   <text x="42" y="99" dominant-baseline="central" font-family="Manrope, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" fill="#f3ecff" fill-opacity="0.90">Total Stars Earned</text>
   <text x="412" y="99" text-anchor="end" dominant-baseline="central" font-family="JetBrains Mono, ui-monospace, monospace" font-size="14" font-weight="700" fill="#ffffff">0</text>
   <circle cx="28" cy="124" r="4" fill="#7dd3fc" />
   <text x="42" y="124" dominant-baseline="central" font-family="Manrope, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" fill="#f3ecff" fill-opacity="0.90">Total Commits</text>
-  <text x="412" y="124" text-anchor="end" dominant-baseline="central" font-family="JetBrains Mono, ui-monospace, monospace" font-size="14" font-weight="700" fill="#ffffff">2</text>
+  <text x="412" y="124" text-anchor="end" dominant-baseline="central" font-family="JetBrains Mono, ui-monospace, monospace" font-size="14" font-weight="700" fill="#ffffff">5</text>
   <circle cx="28" cy="149" r="4" fill="#34d399" />
   <text x="42" y="149" dominant-baseline="central" font-family="Manrope, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" fill="#f3ecff" fill-opacity="0.90">Published Releases</text>
-  <text x="412" y="149" text-anchor="end" dominant-baseline="central" font-family="JetBrains Mono, ui-monospace, monospace" font-size="14" font-weight="700" fill="#ffffff">1</text>
+  <text x="412" y="149" text-anchor="end" dominant-baseline="central" font-family="JetBrains Mono, ui-monospace, monospace" font-size="14" font-weight="700" fill="#ffffff">2</text>
   <circle cx="28" cy="174" r="4" fill="#c4b5fd" />
   <text x="42" y="174" dominant-baseline="central" font-family="Manrope, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" fill="#f3ecff" fill-opacity="0.90">Followers</text>
   <text x="412" y="174" text-anchor="end" dominant-baseline="central" font-family="JetBrains Mono, ui-monospace, monospace" font-size="14" font-weight="700" fill="#ffffff">0</text>
