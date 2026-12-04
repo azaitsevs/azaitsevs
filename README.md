@@ -83,8 +83,9 @@ Areas I focus on:
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=azaitsevs&show_icons=true&theme=buefy&hide_border=true" alt="azaitsevs GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=azaitsevs&layout=compact&theme=buefy&hide_border=true" alt="azaitsevs top languages" height="165" />
+  <img src="./assets/stats-card.svg" alt="azaitsevs GitHub stats" width="49%" />
+  &nbsp;
+  <img src="./assets/langs-card.svg" alt="azaitsevs top languages" width="49%" />
 </p>
 
 <p align="center">
